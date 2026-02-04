@@ -1,0 +1,19 @@
+Comandos GIT: 
+
+Para saber la versión de git:
+git --versión
+-----------------------------------
+Para
+git init
+-----------------------------------
+Para conocer el estado de los archvios
+git status
+-----------------------------------
+Para subir los archivos a git
+git add .
+-----------------------------------
+Para agregar un commit
+git commit -m "....."
+-----------------------------------
+Para ver todos los commit
+git log --oneline
